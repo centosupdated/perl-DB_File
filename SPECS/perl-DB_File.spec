@@ -7,7 +7,7 @@
 
 Name:           perl-DB_File
 Version:        1.842
-Release:        1%{?dist}
+Release:        2%{?dist}
 Summary:        Perl5 access to Berkeley DB version 1.x
 License:        GPL+ or Artistic
 URL:            https://metacpan.org/release/DB_File
@@ -78,6 +78,9 @@ make test
 %{_mandir}/man3/*
 
 %changelog
+* Fri Mar 29 2019 Jitka Plesnikova <jplesnik@redhat.com> - 1.842-2
+- Rebuild with enable hardening (bug #1636329)
+
 * Mon Jul 16 2018 Petr Pisar <ppisar@redhat.com> - 1.842-1
 - 1.842 bump
 
